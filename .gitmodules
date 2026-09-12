@@ -7,6 +7,3 @@
 [submodule "Assets/_UIUnity"]
 	path = Assets/_UIUnity
 	url = https://github.com/NiqonNO/UI-uGUI.git
-[submodule "Assets/_GameJamCore"]
-	path = Assets/_GameJamCore
-	url = https://github.com/NiqonNO/GameJamCore.git
