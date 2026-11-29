@@ -83,7 +83,7 @@ namespace NiqonNO.Samples
 			set => Model.SelectorDataB.DataList = CollectionBObserver.Validate(value);
 		}
 		
-		protected override void SetupViewModel()
+		protected override void OnDocumentUIReloaded()
 		{
 			TernaryObserver = new NOPropertyObserver<Vector3>(Model.TernaryData.Value, DebugValue);
 			QuaternaryObserver = new NOPropertyObserver<Vector4>(Model.QuaternaryData.Value, DebugValue);
@@ -96,8 +96,6 @@ namespace NiqonNO.Samples
 			
 			CollectionSelectionBObserver = new NOPropertyObserver<int>(Model.SelectorDataB.SelectedItem.Value, DebugValue);
 			CollectionBObserver = new NOCollectionObserver<NOSampleModel, INOBindingData>(Model.SelectorDataB.DataList, DebugValue);
-			
-			base.SetupViewModel();
 		}
 
 		private void DebugValue<T>(T value)
