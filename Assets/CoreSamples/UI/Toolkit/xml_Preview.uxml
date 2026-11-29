@@ -16,14 +16,14 @@
                 <ui:DataBinding property="value" data-source-path="Value"/>
             </Bindings>
         </ui:Slider>
-        <NiqonNO.UI.View.NOToggleSelector mode="Horizontal" item-template="project://database/Assets/CoreSamples/UI/Toolkit/xml_Toggle%20Tile.uxml?fileID=9197481963319205126&amp;guid=610c0c0cfb6f1874e93b9601e4ade49a&amp;type=3#xml_Toggle Tile" auto-scroll-ease="OutElastic" auto-scroll-duration="1" scroll-deceleration-duration="0.3" direction="Horizontal" selected-index="0" tile-size="100%" name="selector-sample-A" style="display: flex; flex-grow: 1;">
+        <NiqonNO.UI.View.NOToggleSelector item-template="project://database/Assets/CoreSamples/UI/Toolkit/xml_Toggle%20Tile.uxml?fileID=9197481963319205126&amp;guid=610c0c0cfb6f1874e93b9601e4ade49a&amp;type=3#xml_Toggle Tile" auto-scroll-ease="OutElastic" auto-scroll-duration="1" direction="Horizontal" selected-index="0" name="selector-sample-A" style="display: flex; flex-grow: 1;">
             <Bindings>
                 <ui:DataBinding property="CollectionState" data-source-path="ToggleSelectorState" binding-mode="TwoWay"/>
                 <ui:DataBinding property="SelectedIndex" data-source-path="CollectionSelectionAValue" binding-mode="TwoWay"/>
                 <ui:DataBinding property="SourceCollection" data-source-path="CollectionAValue" binding-mode="ToTarget"/>
             </Bindings>
         </NiqonNO.UI.View.NOToggleSelector>
-        <NiqonNO.UI.View.NOToggleSelector mode="Horizontal" item-template="project://database/Assets/CoreSamples/UI/Toolkit/xml_Toggle%20Tile.uxml?fileID=9197481963319205126&amp;guid=610c0c0cfb6f1874e93b9601e4ade49a&amp;type=3#xml_Toggle Tile" auto-scroll-ease="OutElastic" auto-scroll-duration="1" scroll-deceleration-duration="0.3" direction="Horizontal" selected-index="0" tile-size="100%" name="selector-sample-B" style="display: flex; flex-grow: 0.25;">
+        <NiqonNO.UI.View.NOToggleSelector item-template="project://database/Assets/CoreSamples/UI/Toolkit/xml_Toggle%20Tile.uxml?fileID=9197481963319205126&amp;guid=610c0c0cfb6f1874e93b9601e4ade49a&amp;type=3#xml_Toggle Tile" auto-scroll-ease="OutElastic" auto-scroll-duration="1" direction="Horizontal" selected-index="0" name="selector-sample-B" style="display: flex; flex-grow: 0.25;">
             <Bindings>
                 <ui:DataBinding property="CollectionState" data-source-path="ToggleSelectorState" binding-mode="TwoWay"/>
                 <ui:DataBinding property="SelectedIndex" data-source-path="CollectionSelectionBValue" binding-mode="TwoWay"/>
@@ -37,7 +37,7 @@
                 <ui:DataBinding property="value" binding-mode="TwoWay" data-source-path="Value"/>
             </Bindings>
         </NiqonNO.UI.View.NOQuaternarySlider>
-        <NiqonNO.UI.View.NOColorPicker saturation="1" label="Color Picker" picker-plot-drawer="project://database/Assets/_UIToolkit/Shaders/shg_NO_UI_ColorWheel.shadergraph?fileID=-6465566751694194690&amp;guid=ee7f4fcd1389943458f95f466a449083&amp;type=3#Shader Graphs/shg_NO_UI_ColorWheel" edges-offset="0.1,0.95" picker-plot-type="HueValue_Saturation" name="color-picker-sample" picker-slider-drawer="project://database/Assets/_UIToolkit/Shaders/shg_NO_UI_ColorSlider.shadergraph?fileID=-6465566751694194690&amp;guid=e02609f68bfe822408658f3b0a297cc2&amp;type=3#Shader Graphs/shg_NO_UI_ColorSlider" data-source-type="NiqonNO.UI.MVVM.NOColorPickerViewModel, NiqonNO.UI.ViewModel" value="0,1,-0.1" color-value="rgb(0, 0, 0)" style="height: 422px; flex-grow: 1; flex-direction: column;">
+        <NiqonNO.UI.View.NOColorPicker label="Color Picker" edges-offset="0.1,0.95" picker-plot-type="HueValue_Saturation" name="color-picker-sample" data-source-type="NiqonNO.UI.MVVM.NOColorPickerViewModel, NiqonNO.UI.ViewModel" value="0,1,-0.1" color-value="rgb(0, 0, 0)" style="height: 422px; flex-grow: 1; flex-direction: column;">
             <Bindings>
                 <ui:DataBinding property="PickerPlotType" data-source-path="ColorPickerType" binding-mode="ToTarget"/>
                 <ui:DataBinding property="ColorValue" data-source-path="Value" binding-mode="TwoWay"/>
