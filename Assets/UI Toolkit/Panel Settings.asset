@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 19101, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: PanelSettings
+  m_Name: Panel Settings
   m_EditorClassIdentifier: 
   themeUss: {fileID: -4733365628477956816, guid: b9c64c2d810157743850ffc4b7ef4ca1, type: 3}
   m_DisableNoThemeWarning: 0
@@ -51,4 +51,4 @@ MonoBehaviour:
   m_SpriteShader: {fileID: 19012, guid: 0000000000000000f000000000000000, type: 0}
   m_ICUDataAsset: {fileID: 20204, guid: 0000000000000000f000000000000000, type: 0}
   forceGammaRendering: 0
-  textSettings: {fileID: 0}
+  textSettings: {fileID: 11400000, guid: 3ac464070828cf047ae68127d6f37d6a, type: 2}
